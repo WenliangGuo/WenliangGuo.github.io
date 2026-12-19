@@ -5,6 +5,7 @@ date: 2026-10-28
 venue: 'In submission'
 badge: "Submission"
 image: publications/prosthesis-teaser.jpg
+website: 'https://wenliangguo.github.io/Prosthesis-Page/'
 ---
 **Wenliang Guo**, Qunli Liu, Mengxue Qu, Yan Chen, Gengwei Zhang, Tianlong Chen, Yunmei Liu, Yu Kong
 
